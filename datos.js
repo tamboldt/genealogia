@@ -92,7 +92,7 @@ window.FAMILIA={
 "docs": [
 "melquiades"
 ],
-"falta": "Su bautizo. Una tía cree que pudo ser en Llano Grande, un caserío saliendo de Convención."
+"falta": "Su bautizo. Una tía cree que pudo ser en Llano Grande. No está en los índices de Convención de 1913 a 1918 ni en el de Otaré."
 },
 "melq": {
 "n": "Melquiades",
@@ -255,10 +255,10 @@ window.FAMILIA={
 "st": "hip",
 "f": null,
 "m": null,
-"cu": "Pareja casada hacia febrero de 1891",
+"cu": "Pareja casada en Convención hacia 1890 o 1891, según el índice",
 "tx": "Candidato a papá de Trina solo por los apellidos. Nadie de la familia lo ha confirmado.",
 "h": "",
-"y": "¿1891?"
+"y": "¿1890?"
 },
 "delfina": {
 "n": "Delfina",
@@ -266,10 +266,10 @@ window.FAMILIA={
 "st": "hip",
 "f": null,
 "m": null,
-"cu": "Pareja casada hacia febrero de 1891",
+"cu": "Pareja casada en Convención hacia 1890 o 1891, según el índice",
 "tx": "Candidata a mamá de Trina solo por los apellidos.",
 "h": "",
-"y": "¿1891?"
+"y": "¿1890?"
 },
 "pio": {
 "n": "Pío",
@@ -277,16 +277,17 @@ window.FAMILIA={
 "st": "doc",
 "f": null,
 "m": null,
-"cu": "Activo en Convención entre 1901 y 1915",
+"cu": "Se casó el 18 de enero de 1899 en Convención, muy probablemente",
 "tx": "Papá de siete hijos que hemos encontrado. En 1910 el cura fue hasta El Guamal y allí bautizó a Miguel Ángel.",
 "h": "",
-"y": "1901–1915",
+"y": "1899–1915",
 "docs": [
+"matrimonio99",
 "mellizos",
 "trinidad",
 "miguel"
 ],
-"falta": "Su segundo apellido y sus papás. Su matrimonio con Ana Dolores los nombraría."
+"falta": "Su segundo apellido y sus papás. La partida de matrimonio no los nombra."
 },
 "anad": {
 "n": "Ana Dolores",
@@ -297,13 +298,14 @@ window.FAMILIA={
 "cu": "",
 "tx": "En abril de 1901 tuvo mellizos, Emiliano y Paulina. Año y medio después nació Trinidad.",
 "h": "",
-"y": "1901–1910",
+"y": "1899–1910",
 "docs": [
+"matrimonio99",
 "mellizos",
 "trinidad",
 "miguel"
 ],
-"falta": "Sus papás. Su matrimonio con Pío los nombraría."
+"falta": "Saber si era Santiago Angarita. En su matrimonio aparece como Angarita y en los bautizos de sus hijos como Santiago."
 },
 "joseg": {
 "n": "José",
@@ -578,6 +580,37 @@ window.FAMILIA={
 ],
 "res": "Hernán creía recordar que sus bisabuelos se llamaban Clemente y Eusebia. Estos renglones dicen los mismos nombres."
 },
+"matrimonio99": {
+"a": 1899,
+"t": "El apellido cruzado",
+"tipo": "Matrimonio · 18 de enero de 1899",
+"lugar": "Convención",
+"gente": [
+"pio",
+"anad",
+"trino"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-HWCX?view=explore&groupId=M992-JTY&lang=en&cat=true",
+"pie": "San José de Convención, matrimonios 1897–1908, folio 36",
+"margen": "Pío Quintero con Ana Dolores Angarita",
+"txt": "[[a|Pío Quintero]] y [[b|Ana Dolores Angarita]]… practicada la información verbal, [[c|dispensadas las tres canónicas moniciones]]… testigos Antonio Quintero F. y Calixto Galvis.",
+"firma": "Benito Ovalle A.",
+"n": [
+[
+"a",
+"El papá de Trino, muy probablemente"
+],
+[
+"b",
+"Angarita, no Santiago"
+],
+[
+"c",
+"Se casaron sin esperar los tres avisos"
+]
+],
+"res": "Dos años después nacieron los mellizos, así que la fecha cuadra. Pero aquí ella es Angarita y en los bautizos de sus hijos es Santiago. Puede que llevara los dos apellidos o que el cura se confundiera. Lo damos por muy probable, no por seguro. La partida no nombra a los papás."
+},
 "mellizos": {
 "a": 1901,
 "t": "Dos por uno",
@@ -849,6 +882,7 @@ window.FAMILIA={
 ]
 ],
 "preguntas": [
+"¿Ana Dolores, la mamá de Trino, era Santiago Angarita?",
 "¿Cuál era el segundo apellido de Pío Quintero?",
 "¿Quién más se acuerda de Llano Grande y de Ramona Rojas?",
 "¿En qué año se casaron Trino y Lucía?",
@@ -924,7 +958,7 @@ window.FAMILIA={
 "id": "llano",
 "n": "Llano Grande",
 "c": null,
-"d": "Caserío cerca de Convención",
+"d": "Caserío de Convención o de Ocaña",
 "tx": "Una de las tías cree que aquí bautizaron a José de Jesús. Falta ubicarlo y encontrar la partida.",
 "docs": []
 }
