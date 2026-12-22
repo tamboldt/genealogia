@@ -92,7 +92,7 @@ window.FAMILIA={
 "docs": [
 "melquiades"
 ],
-"falta": "Su bautizo y el nombre de su mamá. El acta de su matrimonio, del 9 de abril de 1938, debería traerlos."
+"falta": "Su bautizo. Una tía cree que pudo ser en Llano Grande, un caserío saliendo de Convención."
 },
 "melq": {
 "n": "Melquiades",
@@ -159,12 +159,12 @@ window.FAMILIA={
 },
 "lucia": {
 "n": "Lucía",
-"s": "Guevara",
+"s": "Guevara Julio",
 "st": "fam",
 "f": "joseg",
 "m": "dolores",
 "cu": "",
-"tx": "Mamá de Hilda María. Sabemos de ella por Hernán.",
+"tx": "Mamá de Hilda María. Hernán no se acordaba de su segundo apellido. Al ver en el árbol a Dolores Julio, lo reconoció: \"Sí, era Julio\".",
 "h": "",
 "falta": "Su bautizo. No ha aparecido en Convención."
 },
@@ -175,18 +175,20 @@ window.FAMILIA={
 "f": null,
 "m": null,
 "cu": "",
-"tx": "Lo recuerda la familia como papá de José de Jesús. Nada más por ahora.",
-"h": ""
+"tx": "Papá de José de Jesús. Lo recuerdan dos de sus nietas.",
+"h": "",
+"falta": "Un documento. El bautizo de José de Jesús debería nombrarlo."
 },
 "rojas": {
-"n": "Nombre desconocido",
+"n": "Ramona",
 "s": "Rojas",
 "st": "fam",
 "f": null,
 "m": null,
 "cu": "",
-"tx": "Mamá de José de Jesús. Se deduce del segundo apellido de él; nadie recuerda el nombre.",
-"h": ""
+"tx": "Mamá de José de Jesús. Su nombre era un vacío en este árbol hasta que lo recordó una de las tías.",
+"h": "",
+"falta": "Un documento. El bautizo de José de Jesús debería nombrarla."
 },
 "felix": {
 "n": "Félix",
@@ -306,32 +308,32 @@ window.FAMILIA={
 "joseg": {
 "n": "José",
 "s": "Guevara",
-"st": "hip",
+"st": "prob",
 "f": null,
 "m": null,
 "cu": "",
-"tx": "Compadre de Pío y Ana Dolores: las dos parejas se bautizaban los hijos. Podría ser el papá de Lucía, pero ella no aparece aún entre sus hijos.",
+"tx": "Compadre de Pío y Ana Dolores: las dos parejas se bautizaban los hijos. Era solo una pista, hasta que Hernán reconoció que Lucía se apellidaba Guevara Julio.",
 "h": "",
 "y": "1905–1911",
 "docs": [
 "miguel"
 ],
-"falta": "El bautizo de Lucía. Entre los hijos que le encontramos todavía no está ella."
+"falta": "El bautizo de Lucía o su matrimonio con Trino, que nombrarían a sus papás."
 },
 "dolores": {
 "n": "Dolores",
 "s": "Julio",
-"st": "hip",
+"st": "prob",
 "f": null,
 "m": null,
 "cu": "",
-"tx": "Esposa de José Guevara. Podría ser la mamá de Lucía; sin probar.",
+"tx": "Esposa de José Guevara. Su apellido, Julio, es el que Hernán reconoció como el segundo de Lucía.",
 "h": "",
 "y": "1905–1911",
 "docs": [
 "miguel"
 ],
-"falta": "El bautizo de Lucía."
+"falta": "El bautizo de Lucía o su matrimonio con Trino."
 },
 "pedroa": {
 "n": "Pedro Alcántara",
@@ -715,7 +717,7 @@ window.FAMILIA={
 "La pista hacia Lucía Guevara"
 ]
 ],
-"res": "Los padrinos, José Guevara y Dolores Julio, podrían ser los papás de Lucía, la mujer con la que se casó Trino. Es una pista, no una prueba."
+"res": "Los padrinos, José Guevara y Dolores Julio, eran muy probablemente los papás de Lucía, la esposa de Trino. Hernán reconoció después que ella se apellidaba Guevara Julio."
 },
 "melquiades": {
 "a": 1914,
@@ -812,7 +814,8 @@ window.FAMILIA={
 "trinidad",
 [
 "Pío Quintero y Ana Dolores Santiago habían tenido mellizos en 1901. En noviembre de 1902 bautizaron a un niño más. El cura escribió Trinidad.",
-"Faltaba saber si ese Trinidad era nuestro Trino. Le preguntamos a Hernán cómo se llamaba el papá y si había un hermano Ángel María. Contestó que sí, que un hermano se llamaba Ángel María, y que el papá era Pío Quintero. El libro dice lo mismo."
+"Faltaba saber si ese Trinidad era nuestro Trino. Le preguntamos a Hernán cómo se llamaba el papá y si había un hermano Ángel María. Contestó que sí, que un hermano se llamaba Ángel María, y que el papá era Pío Quintero. El libro dice lo mismo.",
+"Quedaba Lucía, su esposa. Los padrinos de un hermano de Trino eran José Guevara y Dolores Julio. Cuando Hernán los vio en el árbol, se acordó: el segundo apellido de Lucía era Julio."
 ],
 "",
 []
@@ -838,7 +841,8 @@ window.FAMILIA={
 ],
 "melquiades",
 [
-"Veinticuatro años después, alguien abrió ese libro en la misma página y anotó al margen que se había casado con José de Jesús Santiago. De él todavía no encontramos el bautizo. Su mamá era Rojas, y nadie recuerda su nombre."
+"Veinticuatro años después, alguien abrió ese libro en la misma página y anotó al margen que se había casado con José de Jesús Santiago. De él todavía no encontramos el bautizo.",
+"Su mamá era una Rojas sin nombre, hasta que le preguntamos a una tía. Se llamaba Ramona Rojas. A él, cree ella, lo bautizaron en Llano Grande, el caserío que uno encuentra al venirse de Convención."
 ],
 "",
 []
@@ -846,10 +850,9 @@ window.FAMILIA={
 ],
 "preguntas": [
 "¿Cuál era el segundo apellido de Pío Quintero?",
-"¿Los papás de Lucía eran José Guevara y Dolores Julio?",
+"¿Quién más se acuerda de Llano Grande y de Ramona Rojas?",
 "¿En qué año se casaron Trino y Lucía?",
 "¿Los papás de Trina eran Carlos Rincón y Delfina Reyes?",
-"¿Cómo se llamaba la mamá de José de Jesús?",
 "¿Alguien tiene fotos de los abuelos?"
 ],
 "lugares": [
@@ -916,6 +919,14 @@ window.FAMILIA={
 "docs": [
 "miguel"
 ]
+},
+{
+"id": "llano",
+"n": "Llano Grande",
+"c": null,
+"d": "Caserío cerca de Convención",
+"tx": "Una de las tías cree que aquí bautizaron a José de Jesús. Falta ubicarlo y encontrar la partida.",
+"docs": []
 }
 ]
 };
