@@ -425,7 +425,7 @@ window.FAMILIA={
 "f": null,
 "m": null,
 "cu": "En 1829 bautizó a su hija María Ana en Ocaña. En 1837 ya estaba en Convención. En 1871 era viudo y vendió la casa que había construido en Ocaña",
-"tx": "El Urón más antiguo de esta línea. Llegó a Convención desde Ocaña. Es antepasado nuestro solo si el Clemente de 1864 es el nuestro.",
+"tx": "El Urón más antiguo de esta línea. Llegó a Convención desde Ocaña. Muy probablemente es antepasado nuestro, por Gregoria y Clemente.",
 "h": "",
 "y": "1829",
 "docs": [
