@@ -116,7 +116,7 @@ window.FAMILIA={
 "m": "eusebia",
 "cu": "Nació el 12 de mayo de 1896; bautizado el 22 de julio de 1896 en Convención",
 "tx": "Lo bautizaron a los dos meses, en julio de 1896. Sesenta y cinco años después sacó la cédula en Tibú, el mismo día que Trina, y la firmó de su puño.",
-"h": "Filiberto (1893), Rita (1899), Clemente (1910) y Otoniel (1911)",
+"h": "Filiberto (1893), Atilia (1897, lectura dudosa), Rita (1899), Clemente (1910) y Otoniel (1911)",
 "y": "1896",
 "foto": "aquileo.jpg",
 "docs": [
@@ -229,16 +229,18 @@ window.FAMILIA={
 "st": "doc",
 "f": null,
 "m": "gregoria",
-"cu": "En 1887 y en 1893 estaba en Teorama con Eusebia",
-"tx": "Papá de Aquileo. Hernán recordaba su nombre, y el nombre siguió vivo en la familia. Hay un Clemente Urón bautizado en Convención en 1864 que podría ser él.",
+"cu": "En 1887 y en 1893 estaba en Teorama con Eusebia; en 1896 y en 1899, en Convención",
+"tx": "Papá de Aquileo. Hernán recordaba su nombre, y el nombre siguió vivo en la familia. Muy probablemente es el Clemente que Gregoria Urón bautizó en Convención en 1864: Tiburcio Urón, otro hijo de una Gregoria Urón, fue el padrino de su hija Rita.",
 "h": "",
 "y": "¿1864?",
 "docs": [
 "filiberto93",
 "aquileo",
+"rita99",
+"tiburcio16",
 "clemente"
 ],
-"falta": "Su matrimonio con Eusebia, que diría si es el hijo de Gregoria. No está en los libros de Teorama de 1882 a 1893 ni en el índice de Convención de 1873 a 1895, que casi no trae nada entre 1881 y 1884."
+"falta": "Su matrimonio con Eusebia, que cerraría la duda. Debió ser antes de agosto de 1893, porque a sus hijos los bautizaron como legítimos. No está en Teorama de 1882 a 1893 ni en Convención de 1882 a 1895. Falta buscar en otras parroquias, como Ocaña, González o Brotaré."
 },
 "eusebia": {
 "n": "Eusebia",
@@ -400,11 +402,11 @@ window.FAMILIA={
 "gregoria": {
 "n": "Gregoria",
 "s": "Urón",
-"st": "hip",
+"st": "prob",
 "f": "pedrou",
 "m": "francisca",
 "cu": "La confirmaron en Convención en 1837. En 1871 seguía soltera y vendió en Ocaña la casa de su papá",
-"tx": "Mamá de María Mercedes (1860) y de Clemente (1864). Los dos llevaron su apellido. Si este Clemente es el nuestro, el Urón nos llega por ella.",
+"tx": "Mamá de María Mercedes (1860) y de Clemente (1864). Los dos llevaron su apellido. Muy probablemente también de Tiburcio, que se casó en 1916. Por ella nos llegaría el Urón.",
 "h": "María Ana (1829)",
 "y": "1837",
 "docs": [
@@ -412,13 +414,14 @@ window.FAMILIA={
 "mercedes60",
 "clemente",
 "poder71",
-"venta71"
+"venta71",
+"tiburcio16"
 ]
 },
 "pedrou": {
 "n": "Pedro María",
 "s": "Urón",
-"st": "hip",
+"st": "prob",
 "f": null,
 "m": null,
 "cu": "En 1829 bautizó a su hija María Ana en Ocaña. En 1837 ya estaba en Convención. En 1871 era viudo y vendió la casa que había construido en Ocaña",
@@ -438,7 +441,7 @@ window.FAMILIA={
 "francisca": {
 "n": "Francisca",
 "s": "Sánchez",
-"st": "hip",
+"st": "prob",
 "f": null,
 "m": null,
 "cu": "En julio de 1871 Pedro ya era viudo",
@@ -998,7 +1001,7 @@ window.FAMILIA={
 "Nació en abril"
 ]
 ],
-"res": "Es la partida más antigua donde un Urón aparece con sus papás y abuelos. Si este Clemente es el nuestro, el árbol llega hasta Pedro Urón. Todavía no está probado."
+"res": "Es la partida más antigua donde un Urón aparece con su mamá y sus abuelos. Muy probablemente este Clemente es el nuestro. Si lo es, el árbol llega hasta Pedro Urón."
 },
 "aquileo": {
 "a": 1896,
@@ -1681,6 +1684,57 @@ window.FAMILIA={
 ]
 ],
 "res": "Antes de bautizar a Aquileo en Convención, Clemente y Eusebia estaban en Teorama. En 1887 ya eran allí padrinos de un hijo de Nicolás Ovallos y Ramona Rincón, los mismos que en 1896 fueron padrinos de Aquileo."
+},
+"rita99": {
+"a": 1899,
+"t": "El padrino de Rita",
+"tipo": "Bautizo · junio de 1899",
+"lugar": "Convención",
+"gente": [
+"clemente",
+"eusebia"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-H991-4?view=fullText&lang=en",
+"pie": "San José de Convención, libro 1896–1899, página 306",
+"margen": "Rita Urón",
+"txt": "…nombré [[a|Rita, hija legítima de Clemente Urón y Eusebia Ovallos]]. Fueron sus padrinos [[b|Tiburcio Urón]] y Evangelina Martínez, a quienes advertí el parentesco y obligaciones.",
+"firma": "Benito Ovalle A.",
+"n": [
+[
+"a",
+"Una hermana de Aquileo"
+],
+[
+"b",
+"Otro Urón, muy cerca de la familia"
+]
+],
+"res": "Urón es un apellido escaso en esos libros. Que un Tiburcio Urón fuera el padrino de Rita apunta a que era de la casa."
+},
+"tiburcio16": {
+"a": 1916,
+"t": "Tiburcio, hijo de Gregoria",
+"tipo": "Matrimonio · 21 de marzo de 1916",
+"lugar": "Convención",
+"gente": [
+"gregoria"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-H73C?view=explore&groupId=M992-JTB&lang=en",
+"pie": "San José de Convención, matrimonios desde 1908, página 163, partida 94",
+"margen": "Tiburcio Urón con Juana Pérez",
+"txt": "En la iglesia parroquial de San José de Convención a veintiuno de Marzo de mil novecientos diez y seis, yo el Cura Párroco presencié el matrimonio que in facie Eclesiae contrajo [[a|Tiburcio Urón, hijo natural de Gregoria Urón]], con [[b|Juana Pérez]], hija natural de Inés Toro. Fueron testigos Elías Barrios y Olivia Peñaranda. Doy fe.",
+"firma": "Benito Ovalle A.",
+"n": [
+[
+"a",
+"Igual que el Clemente de 1864"
+],
+[
+"b",
+"Su esposa"
+]
+],
+"res": "Clemente, el de 1864, también era hijo natural de Gregoria Urón. Si este Tiburcio es el padrino de Rita, y todo apunta a que sí, los dos eran hermanos y nuestro Clemente es el hijo de Gregoria. Es una deducción muy fuerte, no una prueba: ningún papel lo dice todavía con todas las letras."
 }
 },
 "relato": [
@@ -1690,7 +1744,7 @@ window.FAMILIA={
 [
 "El primer papel de esta línea está en Ocaña. El 22 de febrero de 1829, Pedro María Urón y Francisca Sánchez bautizaron allí a una niña, María Ana. En 1837 la familia ya estaba en Convención, donde confirmaron a otra hija, María Gregoria.",
 "Gregoria tuvo a María Mercedes en 1860 y a Clemente en 1864, sin casarse, y en los dos bautizos el cura escribió que los abuelos paternos no eran conocidos. Los niños llevaron el apellido de ella. En 1871 su papá, viudo, la mandó a vender la casa que él había levantado en Ocaña, en un lote heredado de su propio papá.",
-"No sabemos si ese Clemente es el nuestro. Sí sabemos que un Clemente Urón y Eusebia Ovalle estaban en Teorama en 1893, y que llevaron a bautizar a Aquileo en Convención el 22 de julio de 1896."
+"Muy probablemente ese Clemente es el nuestro. En 1899 el padrino de una de sus hijas fue Tiburcio Urón, y cuando Tiburcio se casó, en 1916, el cura escribió que era hijo de Gregoria Urón. Lo que ya estaba claro es que un Clemente Urón y Eusebia Ovalle estaban en Teorama en 1893, y que llevaron a bautizar a Aquileo en Convención el 22 de julio de 1896."
 ],
 "aquileo",
 [
@@ -1765,6 +1819,7 @@ window.FAMILIA={
 ]
 ],
 "preguntas": [
+"¿Alguien oyó hablar de un tío Tiburcio Urón, casado con Juana Pérez?",
 "¿Ana Dolores, la mamá de Trino, era Santiago Angarita?",
 "¿Lucía contaba que su familia venía de El Carmen?",
 "¿Cuál era el segundo apellido de Pío Quintero?",
@@ -1791,7 +1846,9 @@ window.FAMILIA={
 "aquileo",
 "mellizos",
 "trinidad",
-"melquiades"
+"melquiades",
+"rita99",
+"tiburcio16"
 ]
 },
 {
