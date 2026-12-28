@@ -401,27 +401,31 @@ window.FAMILIA={
 "st": "hip",
 "f": "pedrou",
 "m": "francisca",
-"cu": "",
+"cu": "La confirmaron en Convención en 1837",
 "tx": "Mamá del Clemente bautizado en 1864, que podría ser o no el nuestro.",
-"h": "",
-"y": "1864",
+"h": "María Ana (1829)",
+"y": "1837",
 "docs": [
+"confirma37",
 "clemente"
 ]
 },
 "pedrou": {
-"n": "Pedro",
+"n": "Pedro María",
 "s": "Urón",
 "st": "hip",
 "f": null,
 "m": null,
-"cu": "Aparece como padrino en 1837 y 1839",
-"tx": "El Urón más antiguo encontrado en Convención. Es ancestro solo si el Clemente de 1864 es el nuestro.",
+"cu": "En 1829 bautizó a su hija María Ana en Ocaña. En 1837 ya estaba en Convención, donde confirmaron a Gregoria",
+"tx": "El Urón más antiguo de esta línea. Llegó a Convención desde Ocaña. Es antepasado nuestro solo si el Clemente de 1864 es el nuestro.",
 "h": "",
-"y": "1837",
+"y": "1829",
 "docs": [
+"ocana29",
+"confirma37",
 "clemente"
-]
+],
+"falta": "Su bautizo o su matrimonio en Ocaña, para saber quiénes eran sus papás."
 },
 "francisca": {
 "n": "Francisca",
@@ -430,10 +434,12 @@ window.FAMILIA={
 "f": null,
 "m": null,
 "cu": "",
-"tx": "Abuela materna del Clemente bautizado en 1864.",
+"tx": "Esposa de Pedro. Es la abuela materna del Clemente bautizado en 1864.",
 "h": "",
-"y": "1864",
+"y": "1829",
 "docs": [
+"ocana29",
+"confirma37",
 "clemente"
 ]
 },
@@ -1484,15 +1490,76 @@ window.FAMILIA={
 ]
 ],
 "res": "Este papel une los dos pueblos. En Convención, en 1916, los abuelos de Maximiliano eran Evaristo Guevara y Encarnación Picón. Aquí están los dos, en El Carmen, bautizando a José Encarnación."
+},
+"ocana29": {
+"a": 1829,
+"t": "Los Urón de Ocaña",
+"tipo": "Bautizo · 22 de febrero de 1829",
+"lugar": "Parroquia de Santa Ana, Ocaña",
+"gente": [
+"pedrou",
+"francisca"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-J9XN?view=fullText&lang=en",
+"pie": "Santa Ana de Ocaña, libro 1824–1833, página 343",
+"margen": "María Ana Gavina de la Trinidad Urón y Sánchez",
+"txt": "En Ocaña, a veinte y dos de Febrero de mil ochocientos veinte y nueve, yo el Presbítero José Julián Patiño, cura y Vicario de esta Santa Iglesia, certifico que el Señor Presbítero José Jesús Quintero, con mi licencia, bautizó, puso óleo y crisma a [[a|María Ana Gavina de la Trinidad]], hija legítima de [[b|Pedro María Urón y de Francisca Sánchez]]. [[c|Nació el 19]] de los corrientes. Fueron padrinos Facundo Jácome y Nepomuceno Sánchez, a quienes se les advirtió lo necesario. Y para que conste lo firmo.",
+"firma": "José Julián Patiño",
+"n": [
+[
+"a",
+"La niña. Si Gregoria es de los nuestros, esta es su hermana"
+],
+[
+"b",
+"La misma pareja que aparece como abuelos de Clemente en 1864"
+],
+[
+"c",
+"Tenía tres días"
+]
+],
+"res": "Este papel saca el apellido de Convención y lo lleva a Ocaña. Los abuelos de Clemente ya estaban casados en 1829 y bautizaban allí a sus hijos."
+},
+"confirma37": {
+"a": 1837,
+"t": "María Gregoria",
+"tipo": "Lista de confirmaciones · 1837",
+"lugar": "Convención",
+"gente": [
+"gregoria",
+"pedrou",
+"francisca"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-HTS9?view=fullText&lang=en",
+"pie": "San José de Convención, confirmaciones de 1837, imagen 16",
+"margen": "María Gregoria",
+"txt": "[[a|María Gregoria]]. [[b|Pedro Urón, Francisca Sánchez]]. [[c|Antonia Estrada]].",
+"firma": "",
+"n": [
+[
+"a",
+"La niña confirmada"
+],
+[
+"b",
+"Sus papás"
+],
+[
+"c",
+"En la tercera columna, donde va la madrina"
+]
+],
+"res": "Son pocos nombres en una lista, pero dicen dos cosas: Gregoria era hija de Pedro y Francisca, y en 1837 la familia ya estaba en Convención."
 }
 },
 "relato": [
 [
-"Urón · 1837–1961",
+"Urón · 1829–1961",
 "Un apellido escaso",
 [
-"El primer Urón que encontramos en Convención se llama Pedro. En 1837 y en 1839 no aparece como papá ni como hijo, sino como padrino.",
-"En 1864 bautizan a un Clemente Urón, hijo de Gregoria y nieto de Pedro. No sabemos si es el nuestro. Sí sabemos que un Clemente Urón y Eusebia Ovalle llevaron a bautizar a Aquileo el 22 de julio de 1896."
+"El primer papel de esta línea está en Ocaña. El 22 de febrero de 1829, Pedro María Urón y Francisca Sánchez bautizaron allí a una niña, María Ana. En 1837 la familia ya estaba en Convención, donde confirmaron a otra hija, María Gregoria.",
+"En 1864 bautizan en Convención a un Clemente Urón, hijo de Gregoria y nieto de Pedro y Francisca. No sabemos si es el nuestro. Sí sabemos que un Clemente Urón y Eusebia Ovalle llevaron a bautizar a Aquileo el 22 de julio de 1896."
 ],
 "aquileo",
 [
@@ -1586,6 +1653,7 @@ window.FAMILIA={
 "d": "Norte de Santander",
 "tx": "El centro de casi todo. En la parroquia de San José están los bautizos de Aquileo, Trino y Melquiades.",
 "docs": [
+"confirma37",
 "clemente",
 "aquileo",
 "mellizos",
@@ -1644,8 +1712,10 @@ window.FAMILIA={
 8.237
 ],
 "d": "Norte de Santander",
-"tx": "De aquí es Camilo. Todavía no hemos buscado en sus parroquias.",
-"docs": []
+"tx": "De aquí es Camilo. Y aquí estaban Pedro Urón y Francisca Sánchez en 1829, antes de irse a Convención.",
+"docs": [
+"ocana29"
+]
 },
 {
 "id": "guamal",
