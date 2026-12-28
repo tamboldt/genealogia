@@ -311,36 +311,37 @@ window.FAMILIA={
 "falta": "Saber si era Santiago Angarita. En su matrimonio aparece como Angarita y en los bautizos de sus hijos como Santiago."
 },
 "joseg": {
-"n": "José",
-"s": "Guevara",
+"n": "José Encarnación",
+"s": "Guevara Picón",
 "st": "prob",
 "f": "evaristo",
 "m": "encarna",
-"cu": "",
-"tx": "Compadre de Pío y Ana Dolores: las dos parejas se bautizaban los hijos. Era solo una pista, hasta que Hernán reconoció que Lucía se apellidaba Guevara Julio. En algunas partidas aparece como José E. Otra familia lo tiene en su árbol como José Encarnación, nacido en El Carmen el 24 de marzo de 1873 y casado con Dolores el 21 de noviembre de 1895.",
+"cu": "Nació el 24 de marzo de 1873 y lo bautizaron el 30 en El Carmen",
+"tx": "Compadre de Pío y Ana Dolores: las dos parejas se bautizaban los hijos. Era solo una pista, hasta que Hernán reconoció que Lucía se apellidaba Guevara Julio. En Convención los curas lo anotaron como José o José E.; en El Carmen apareció su bautizo, con los mismos papás que nombra el de su hijo Maximiliano.",
 "h": "",
-"y": "¿1873?–1916",
+"y": "nació en 1873",
 "docs": [
+"josee73",
 "miguel",
 "maximiliano"
 ],
-"falta": "Leer su matrimonio de 1895 en El Carmen y encontrar el bautizo de Lucía."
+"falta": "Leer su matrimonio con Dolores, que otro árbol pone en El Carmen en 1895, y encontrar el bautizo de Lucía."
 },
 "dolores": {
 "n": "Dolores",
-"s": "Julio",
+"s": "Julio Pérez",
 "st": "prob",
 "f": "josecruz",
 "m": "francisd",
 "cu": "",
 "tx": "Esposa de José Guevara. Su apellido, Julio, es el que Hernán reconoció como el segundo de Lucía.",
-"h": "",
-"y": "¿1875?–1916",
+"h": "María (1874), Dámaso (1875) y Feliciana, entre otros",
+"y": "",
 "docs": [
 "miguel",
 "maximiliano"
 ],
-"falta": "Leer su matrimonio de 1895 en El Carmen y encontrar el bautizo de Lucía."
+"falta": "Su bautizo. En El Carmen aparecieron los de varios hermanos, pero todavía no el de ella."
 },
 "pedroa": {
 "n": "Pedro Alcántara",
@@ -518,159 +519,433 @@ window.FAMILIA={
 },
 "evaristo": {
 "n": "Evaristo",
-"s": "Guevara",
+"s": "Guevara Rincón",
 "st": "prob",
 "f": "esteban",
 "m": "josefar",
-"cu": "",
-"tx": "Papá de José Guevara. En los bautizos de Convención de 1916 a 1921 aparece como abuelo de varios niños. Según el árbol de otra familia en FamilySearch, nació en El Carmen el 26 de octubre de 1848 y se casó allí con Encarnación el 16 de noviembre de 1870.",
-"h": "",
-"y": "¿1848?",
+"cu": "Nació el 26 de octubre de 1848 y lo bautizaron el 5 de noviembre en El Carmen. Se casó allí con Encarnación el 16 de noviembre de 1870, según el índice",
+"tx": "Papá de José Encarnación. En los bautizos de Convención de 1916 a 1921 aparece como abuelo de varios niños. Él y dos de sus hermanos se casaron con tres hermanas Picón.",
+"h": "Francisco, casado con Isabel Picón, y Venancio, casado con Silvestra Picón",
+"y": "nació en 1848",
 "docs": [
+"evaristo48",
+"josee73",
 "maximiliano"
 ],
 "falta": "Leer su matrimonio de 1870 en El Carmen."
 },
 "encarna": {
-"n": "Encarnación",
-"s": "Picón",
+"n": "María de la Encarnación",
+"s": "Picón Ballesteros",
 "st": "prob",
 "f": "josecarm",
 "m": "casimira",
-"cu": "",
-"tx": "Mamá de José Guevara y esposa de Evaristo. Según el árbol de otra familia en FamilySearch, se casó en El Carmen el 16 de noviembre de 1870.",
-"h": "",
-"y": "¿1850?",
+"cu": "Nació el 25 de marzo de 1850 y la bautizaron el 27 en El Carmen",
+"tx": "Mamá de José Encarnación y esposa de Evaristo. Dos de sus hermanas se casaron con hermanos de él.",
+"h": "Isabel y Silvestra",
+"y": "nació en 1850",
 "docs": [
+"encarna50",
+"josee73",
 "maximiliano"
 ],
 "falta": "Leer su matrimonio de 1870 en El Carmen."
 },
 "josecruz": {
 "n": "José de la Cruz",
-"s": "Julio",
+"s": "Julio Bustos",
 "st": "prob",
 "f": "trinidadj",
 "m": "justa",
-"cu": "",
-"tx": "Papá de Dolores Julio. De él viene el apellido que Hernán reconoció. Según el árbol de otra familia en FamilySearch, nació hacia 1845.",
-"h": "",
-"y": "¿1845?",
+"cu": "Nació el 14 de junio de 1845 y lo bautizaron el 18 en El Carmen",
+"tx": "Papá de Dolores Julio. De él viene el apellido que Hernán reconoció.",
+"h": "María Dolores y Melchora",
+"y": "nació en 1845",
 "docs": [
+"josecruz45",
 "maximiliano"
 ],
 "falta": "Su matrimonio con Francisca Pérez."
 },
 "francisd": {
-"n": "Francisca D.",
-"s": "Pérez",
+"n": "Francisca Dolores",
+"s": "Pérez Villarreal",
 "st": "prob",
 "f": "santiagop",
 "m": "carmenv",
 "cu": "",
-"tx": "Mamá de Dolores Julio. El cura solo dejó la inicial de su segundo nombre. El árbol de otra familia en FamilySearch la llama Francisca de los Dolores, y la inicial coincide.",
-"h": "",
-"y": "¿1848?",
+"tx": "Mamá de Dolores Julio. En Convención el cura solo dejó la inicial de su segundo nombre. En El Carmen lo escribieron completo en los bautizos de sus otros hijos.",
+"h": "Nicolasa (1859) y Marquesa, entre otros",
+"y": "",
 "docs": [
+"nicolasa60",
 "maximiliano"
 ],
-"falta": "Leer su bautizo en El Carmen."
+"falta": "Su bautizo, hacia 1848 según otro árbol."
 },
 "esteban": {
-"n": "Juan Esteban",
+"n": "Esteban",
 "s": "Guevara",
-"st": "hip",
-"f": null,
-"m": null,
-"cu": "Se habría casado con Josefa el 9 de noviembre de 1824 en El Carmen",
-"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"st": "prob",
+"f": "luisg",
+"m": "micaela",
+"cu": "",
+"tx": "Papá de Evaristo. Su nombre está en el bautizo de él y en los de varios nietos. Según el árbol de otra familia, se llamaba Juan Esteban y se casó con Josefa en 1824.",
 "h": "",
-"y": "¿1803?",
-"falta": "Leer la partida original en el libro de El Carmen."
+"y": "papá en 1848",
+"falta": "Leer su matrimonio.",
+"docs": [
+"evaristo48",
+"josee73"
+]
 },
 "josefar": {
-"n": "Josefa Braulia",
+"n": "María Josefa",
 "s": "Rincón Picón",
-"st": "hip",
-"f": null,
-"m": null,
-"cu": "Se habría casado con Juan Esteban el 9 de noviembre de 1824 en El Carmen",
-"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original. Un segundo árbol la llama Josefa Ballesteros, así que hay que comprobar el apellido.",
+"st": "prob",
+"f": "felipe",
+"m": "petronila",
+"cu": "",
+"tx": "Mamá de Evaristo. Un árbol de otra familia la llamaba Josefa Ballesteros, pero todas las partidas dicen Rincón.",
 "h": "",
-"y": "¿1806?",
-"falta": "Leer la partida original en el libro de El Carmen."
+"y": "mamá en 1848",
+"falta": "Leer su matrimonio.",
+"docs": [
+"evaristo48",
+"josee73"
+]
 },
 "josecarm": {
 "n": "José del Carmen",
 "s": "Picón González",
-"st": "hip",
-"f": null,
-"m": null,
-"cu": "Se habría casado con Casimira el 24 de septiembre de 1846 en El Carmen",
-"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"st": "prob",
+"f": "pedroal",
+"m": "isidora",
+"cu": "",
+"tx": "Papá de Encarnación. Según el árbol de otra familia, se casó con Casimira en 1846.",
 "h": "",
-"y": "¿1826?",
-"falta": "Leer la partida original en el libro de El Carmen."
+"y": "papá en 1850",
+"falta": "Leer su matrimonio.",
+"docs": [
+"encarna50",
+"josee73"
+]
 },
 "casimira": {
 "n": "Casimira",
 "s": "Ballesteros García",
-"st": "hip",
-"f": null,
-"m": null,
-"cu": "Se habría casado con José del Carmen el 24 de septiembre de 1846 en El Carmen",
-"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"st": "prob",
+"f": "pedrob",
+"m": "toribia",
+"cu": "",
+"tx": "Mamá de Encarnación. Tres de sus hijas se casaron con tres hermanos Guevara.",
 "h": "",
-"y": "¿1823?",
-"falta": "Leer la partida original en el libro de El Carmen."
+"y": "mamá en 1850",
+"falta": "Leer su matrimonio.",
+"docs": [
+"encarna50",
+"josee73"
+]
 },
 "trinidadj": {
-"n": "José de la Trinidad",
+"n": "José",
 "s": "Julio Santiago",
-"st": "hip",
-"f": null,
-"m": null,
+"st": "prob",
+"f": "manuelj",
+"m": "anas",
 "cu": "",
-"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"tx": "Papá de José de la Cruz. Las partidas lo llaman José. El árbol de otra familia le pone José de la Trinidad.",
 "h": "",
-"y": "¿1823?",
-"falta": "Leer la partida original en el libro de El Carmen."
+"y": "papá en 1845",
+"falta": "Leer su matrimonio.",
+"docs": [
+"josecruz45"
+]
 },
 "justa": {
 "n": "María Justa",
-"s": "Bustos",
-"st": "hip",
-"f": null,
-"m": null,
+"s": "Bustos Contreras",
+"st": "prob",
+"f": "juanfb",
+"m": "casilda",
 "cu": "",
-"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"tx": "Mamá de José de la Cruz. En algunas partidas es Justa y en otras María Justa.",
 "h": "",
-"y": "¿1820?",
-"falta": "Leer la partida original en el libro de El Carmen."
+"y": "mamá en 1845",
+"falta": "Leer su matrimonio.",
+"docs": [
+"josecruz45"
+]
 },
 "santiagop": {
 "n": "Santiago",
-"s": "Pérez",
-"st": "hip",
-"f": null,
-"m": null,
-"cu": "Se habría casado con María del Carmen el 22 de octubre de 1844 en El Carmen",
-"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"s": "Pérez Portillo",
+"st": "prob",
+"f": "josemp",
+"m": "josefap",
+"cu": "",
+"tx": "Papá de Francisca Dolores. Según el árbol de otra familia, se casó con María del Carmen en 1844.",
 "h": "",
-"y": "casado ¿1844?",
-"falta": "Leer la partida original en el libro de El Carmen."
+"y": "papá en 1859",
+"falta": "Leer su matrimonio.",
+"docs": [
+"nicolasa60"
+]
 },
 "carmenv": {
 "n": "María del Carmen",
 "s": "Villarreal Jaime",
-"st": "hip",
+"st": "prob",
+"f": "cayetano",
+"m": "mariao",
+"cu": "",
+"tx": "Mamá de Francisca Dolores.",
+"h": "",
+"y": "mamá en 1859",
+"falta": "Leer su matrimonio.",
+"docs": [
+"nicolasa60"
+]
+},
+"luisg": {
+"n": "Luis",
+"s": "Guevara",
+"st": "prob",
 "f": null,
 "m": null,
-"cu": "Se habría casado con Santiago el 22 de octubre de 1844 en El Carmen",
-"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"cu": "",
+"tx": "Abuelo paterno de Evaristo.",
 "h": "",
-"y": "¿1829?",
-"falta": "Leer la partida original en el libro de El Carmen."
+"y": "abuelo en 1848",
+"docs": [
+"evaristo48"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"micaela": {
+"n": "Micaela",
+"s": "del Real",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuela paterna de Evaristo.",
+"h": "",
+"y": "abuela en 1848",
+"docs": [
+"evaristo48"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"felipe": {
+"n": "Felipe",
+"s": "Rincón",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuelo materno de Evaristo. No sabemos si es pariente de los Rincón de Trina.",
+"h": "",
+"y": "abuelo en 1848",
+"docs": [
+"evaristo48"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"petronila": {
+"n": "Petronila",
+"s": "Picón",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuela materna de Evaristo. El apellido Picón vuelve en la esposa de él.",
+"h": "",
+"y": "abuela en 1848",
+"docs": [
+"evaristo48"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"pedroal": {
+"n": "Pedro Alcántara",
+"s": "Picón",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuelo paterno de Encarnación.",
+"h": "",
+"y": "abuelo en 1850",
+"docs": [
+"encarna50"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"isidora": {
+"n": "Isidora",
+"s": "González",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuela paterna de Encarnación.",
+"h": "",
+"y": "abuela en 1850",
+"docs": [
+"encarna50"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"pedrob": {
+"n": "Pedro",
+"s": "Ballesteros",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuelo materno de Encarnación.",
+"h": "",
+"y": "abuelo en 1850",
+"docs": [
+"encarna50"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"toribia": {
+"n": "Toribia",
+"s": "García",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuela materna de Encarnación.",
+"h": "",
+"y": "abuela en 1850",
+"docs": [
+"encarna50"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"manuelj": {
+"n": "Manuel",
+"s": "Julio",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuelo paterno de José de la Cruz. El cura abrevió el nombre como Ml., que se lee Manuel.",
+"h": "",
+"y": "abuelo en 1845",
+"docs": [
+"josecruz45"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"anas": {
+"n": "Ana",
+"s": "Santiago",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuela paterna de José de la Cruz. Lleva el apellido Santiago, pero no sabemos si tiene que ver con los otros Santiago de la familia.",
+"h": "",
+"y": "abuela en 1845",
+"docs": [
+"josecruz45"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"juanfb": {
+"n": "Juan Francisco",
+"s": "Bustos",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuelo materno de José de la Cruz.",
+"h": "",
+"y": "abuelo en 1845",
+"docs": [
+"josecruz45"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"casilda": {
+"n": "Casilda",
+"s": "Contreras",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuela materna de José de la Cruz.",
+"h": "",
+"y": "abuela en 1845",
+"docs": [
+"josecruz45"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"josemp": {
+"n": "José Manuel",
+"s": "Pérez",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuelo paterno de Francisca Dolores y de su hermana Nicolasa.",
+"h": "",
+"y": "abuelo en 1860",
+"docs": [
+"nicolasa60"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"josefap": {
+"n": "Josefa",
+"s": "Portillo",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuela paterna de Francisca Dolores y de su hermana Nicolasa.",
+"h": "",
+"y": "abuela en 1860",
+"docs": [
+"nicolasa60"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"cayetano": {
+"n": "Cayetano",
+"s": "Villarreal",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuelo materno de Francisca Dolores y de su hermana Nicolasa.",
+"h": "",
+"y": "abuelo en 1860",
+"docs": [
+"nicolasa60"
+],
+"falta": "Su bautizo o su matrimonio."
+},
+"mariao": {
+"n": "María de la O",
+"s": "Jaime",
+"st": "prob",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Abuela materna de Francisca Dolores y de su hermana Nicolasa.",
+"h": "",
+"y": "abuela en 1860",
+"docs": [
+"nicolasa60"
+],
+"falta": "Su bautizo o su matrimonio."
 }
 },
 "papeles": {
@@ -1014,6 +1289,201 @@ window.FAMILIA={
 ],
 "res": "Aquileo y Trina sacaron la cédula juntos. Él la firmó. En la de ella el registrador escribió: \"Manifiesta no saber firmar\". A los dos les pusieron la misma fecha de nacimiento, 31 de diciembre de 1899, aunque él había nacido en 1896.",
 "resumen": 1
+},
+"josecruz45": {
+"a": 1845,
+"t": "Catorce de junio",
+"tipo": "Bautizo · 18 de junio de 1845",
+"lugar": "Parroquia de Nuestra Señora del Carmen, El Carmen",
+"gente": [
+"josecruz",
+"trinidadj",
+"justa",
+"manuelj",
+"anas",
+"juanfb",
+"casilda"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-89ZR-DQX?view=fullText&lang=en",
+"pie": "Bautizos de El Carmen, imagen 261",
+"margen": "José de la Cruz Julio",
+"txt": "En esta Santa Iglesia Parroquial del Carmen, a los 18 días del mes de Junio, yo el Presbítero Antolín Torrado, cura propio, bauticé, puse óleo y crisma a [[a|José de la Cruz, que nació el 14 del corriente]], hijo legítimo de [[b|José Julio y Justa Bustos]]; abuelos paternos [[c|Ml. Julio y Ana Santiago]], maternos [[d|Juan Francisco Bustos y Casilda Contreras]]. Fueron sus padrinos Manuel Sánchez y Juana Toscano…",
+"firma": "Antolín Torrado",
+"n": [
+[
+"a",
+"El papá de Dolores Julio"
+],
+[
+"b",
+"Sus papás"
+],
+[
+"c",
+"Los abuelos paternos. Ml. es Manuel"
+],
+[
+"d",
+"Los abuelos maternos"
+]
+],
+"res": "Es el papel más antiguo de la rama Julio. El cura nombró a los cuatro abuelos, y así el apellido que Hernán reconoció llega hasta Manuel Julio."
+},
+"evaristo48": {
+"a": 1848,
+"t": "Había muerto el cura",
+"tipo": "Bautizo · 5 de noviembre de 1848",
+"lugar": "Parroquia de Nuestra Señora del Carmen, El Carmen",
+"gente": [
+"evaristo",
+"esteban",
+"josefar",
+"luisg",
+"micaela",
+"felipe",
+"petronila"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-893R-Q?view=fullText&lang=en",
+"pie": "Bautizos de El Carmen, imagen 314",
+"margen": "José Ebaristo del Carmen Guebara",
+"txt": "En la Parroquia del Carmen, a cinco de Noviembre de mil ochocientos cuarenta i ocho, [[a|habiendo fallecido el Cura propio]]… el Cura interino bauticé solemnemente a [[b|José Ebaristo del Carmen, hijo legítimo de Esteban Guebara i María Josefa Rincón, nació el veinte i seis de octubre]] del corriente año. [[c|Abuelos paternos Luis Guebara i Micaela del Real]], [[d|maternos Felipe Rincón i Petronila Picón]]. Sus padrinos Bartolomé Garbis i Rosa Pérez…",
+"firma": "",
+"n": [
+[
+"a",
+"Lo bautizó un cura interino"
+],
+[
+"b",
+"Evaristo y sus papás"
+],
+[
+"c",
+"Los abuelos Guevara"
+],
+[
+"d",
+"Los abuelos Rincón y Picón"
+]
+],
+"res": "El cura del pueblo acababa de morir y a Evaristo lo bautizó el interino. Escribió Guevara con b y anotó a los cuatro abuelos."
+},
+"encarna50": {
+"a": 1850,
+"t": "María de la Encarnación",
+"tipo": "Bautizo · 27 de marzo de 1850",
+"lugar": "Parroquia de Nuestra Señora del Carmen, El Carmen",
+"gente": [
+"encarna",
+"josecarm",
+"casimira",
+"pedroal",
+"isidora",
+"pedrob",
+"toribia"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-893P-L?view=fullText&lang=en",
+"pie": "Bautizos de El Carmen, imagen 336",
+"margen": "María de la Encarnación Picón",
+"txt": "En la Parroquia Nuestra Señora del Carmen, Provincia de Ocaña, a los veinte i siete días del mes de Marzo de mil ochocientos cincuenta… el Presbítero José Tomás Pineda con mi licencia bautizó solemnemente a una niña que [[a|nació el veinte i cinco]] i se le nombró María de la Encarnación, hija legítima de [[b|José Carmen Picón i Casimira Ballesteros]]. Abuelos paternos [[c|Pedro Alcántar Picón e Isidora González]], maternos [[d|Pedro Ballesteros i Toribia García]]…",
+"firma": "Ángel Araujo",
+"n": [
+[
+"a",
+"El 25 de marzo es el día de la Encarnación"
+],
+[
+"b",
+"Sus papás"
+],
+[
+"c",
+"Los abuelos Picón y González"
+],
+[
+"d",
+"Los abuelos Ballesteros y García"
+]
+],
+"res": "Nació el 25 de marzo, día de la Encarnación, y así la llamaron. Veintitrés años después, casi en la misma fecha, le puso el mismo nombre a un hijo."
+},
+"nicolasa60": {
+"a": 1860,
+"t": "La hermana de Francisca",
+"tipo": "Bautizo · 25 de marzo de 1860",
+"lugar": "Parroquia de Nuestra Señora del Carmen, El Carmen",
+"gente": [
+"santiagop",
+"carmenv",
+"josemp",
+"josefap",
+"cayetano",
+"mariao",
+"francisd"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-8932-G?view=fullText&lang=en",
+"pie": "Bautizos de El Carmen, imagen 542",
+"margen": "Nicolasa Pérez",
+"txt": "En la parroquia de Nuestra Señora del Carmen, Departamento de Ocaña, a veinte i cinco de Marzo de mil ochocientos sesenta… bauticé solemnemente a [[a|Nicolasa, que nació el dos de Diciembre último]], hija legítima de [[b|Santiago Pérez i María del Carmen Villarreal]]; abuelos paternos [[c|José Manuel Pérez i Josefa Portillo]], maternos [[d|Cayetano Villarreal i María de la O Jaime]]; fueron sus padrinos Miguel Roland i Petrona Peña…",
+"firma": "",
+"n": [
+[
+"a",
+"Una hermana menor de Francisca Dolores"
+],
+[
+"b",
+"Los papás de las dos"
+],
+[
+"c",
+"Los abuelos Pérez y Portillo"
+],
+[
+"d",
+"Los abuelos Villarreal y Jaime"
+]
+],
+"res": "El bautizo de Francisca Dolores no ha aparecido, pero el de su hermana Nicolasa nombra a los mismos papás y, de paso, a los cuatro abuelos."
+},
+"josee73": {
+"a": 1873,
+"t": "Seis días de nacido",
+"tipo": "Bautizo · 30 de marzo de 1873",
+"lugar": "Parroquia de Nuestra Señora del Carmen, El Carmen",
+"gente": [
+"joseg",
+"evaristo",
+"encarna",
+"esteban",
+"josefar",
+"josecarm",
+"casimira"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-89MH-S?view=fullText&lang=en",
+"pie": "Bautizos de El Carmen, folio 37, imagen 1001",
+"margen": "José Encarnación Guevara",
+"txt": "En esta santa iglesia parroquial del Carmen, a treinta de Marzo de mil ochocientos setentaitres, bauticé, puse óleo y crisma a un niño de [[a|seis días de nacido]] a quien nombré José Encarnación, hijo legítimo de [[b|Evaristo Guevara i Encarnación Picón]]: abuelos paternos [[c|Esteban Guevara i Josefa Rincón]]; maternos [[d|José del Carmen Picón i Casimira Ballesteros]]: fueron padrinos Vicente Guevara i Juana García…",
+"firma": "José Santos Yllera",
+"n": [
+[
+"a",
+"Nació el 24 de marzo, un día antes que el cumpleaños de su mamá"
+],
+[
+"b",
+"Los mismos papás que nombra el bautizo de Maximiliano en 1916"
+],
+[
+"c",
+"Los abuelos Guevara"
+],
+[
+"d",
+"Los abuelos Picón"
+]
+],
+"res": "Este papel une los dos pueblos. En Convención, en 1916, los abuelos de Maximiliano eran Evaristo Guevara y Encarnación Picón. Aquí están los dos, en El Carmen, bautizando a José Encarnación."
 }
 },
 "relato": [
@@ -1049,7 +1519,23 @@ window.FAMILIA={
 "maximiliano",
 [
 "Ese segundo apellido abrió otra puerta. En 1916 José y Dolores bautizaron a Maximiliano, y el cura anotó a los cuatro abuelos: Evaristo Guevara, Encarnación Picón, José de la Cruz Julio y Francisca Pérez.",
-"Con esos nombres apareció otra familia que ya los tenía en su árbol. Dice que los Guevara y los Julio venían de El Carmen, y nombra a los papás de cada uno, nacidos entre 1800 y 1830, más o menos. Falta leer esas partidas para darlo por seguro."
+"Con esos nombres apareció otra familia que ya los tenía en su árbol y que señalaba otro pueblo: El Carmen."
+]
+],
+[
+"Guevara y Julio · 1845–1873",
+"Tres hermanos y tres hermanas",
+[
+"Fuimos a leer los libros de El Carmen y ahí estaban. El 30 de marzo de 1873 bautizaron a José Encarnación Guevara, de seis días de nacido. Sus papás eran Evaristo y Encarnación, los mismos que el cura de Convención anotó como abuelos cuarenta y tres años después."
+],
+"josee73",
+[
+"Los bautizos siguientes contaron algo más. Tres hermanos Guevara, Evaristo, Francisco y Venancio, se casaron con tres hermanas Picón: Encarnación, Isabel y Silvestra. Los hijos de las tres parejas tenían los mismos cuatro abuelos."
+],
+"",
+[
+"En El Carmen los curas anotaban a los abuelos desde los años cuarenta. Por eso esta rama es la que más lejos llega: dieciséis nombres de gente que ya era abuela entre 1845 y 1860.",
+"El eslabón más importante que falta es el de Lucía. Su bautizo diría si José Encarnación y Dolores eran sus papás."
 ]
 ],
 [
@@ -1118,6 +1604,23 @@ window.FAMILIA={
 "tx": "De aquí venían los Sanguino, los Lobo y los Zapardiel.",
 "docs": [
 "matrimonio07"
+]
+},
+{
+"id": "elcarmen",
+"n": "El Carmen",
+"c": [
+-73.447,
+8.511
+],
+"d": "Norte de Santander",
+"tx": "De aquí venían los Guevara, los Picón, los Julio y los Pérez. Es el pueblo de la familia de Lucía por los dos lados.",
+"docs": [
+"josecruz45",
+"evaristo48",
+"encarna50",
+"nicolasa60",
+"josee73"
 ]
 },
 {
