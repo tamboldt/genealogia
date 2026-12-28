@@ -165,8 +165,11 @@ window.FAMILIA={
 "m": "dolores",
 "cu": "",
 "tx": "Mamá de Hilda María. Hernán no se acordaba de su segundo apellido. Al ver en el árbol a Dolores Julio, lo reconoció: \"Sí, era Julio\".",
-"h": "",
-"falta": "Su bautizo. No ha aparecido en Convención."
+"h": "Muy probablemente Ruperta, Rita, Luis José, Carmelo Enrique, Maximiliano, José Dolores y Carmela",
+"falta": "Su bautizo. No ha aparecido en Convención.",
+"docs": [
+"maximiliano"
+]
 },
 "vicente": {
 "n": "Vicente",
@@ -255,10 +258,10 @@ window.FAMILIA={
 "st": "hip",
 "f": null,
 "m": null,
-"cu": "Pareja casada en Convención hacia 1890 o 1891, según el índice",
-"tx": "Candidato a papá de Trina solo por los apellidos. Nadie de la familia lo ha confirmado.",
+"cu": "Se casaron el 16 de febrero de 1891 en Convención, según el árbol de otra familia. El índice del libro coincide.",
+"tx": "Candidato a papá de Trina por los apellidos. Hay una pista más: en 1920 una Trinidad Rincón fue madrina de Carlos Samuel, nieto suyo. Trina podría ser Trinidad, pero falta probarlo.",
 "h": "",
-"y": "¿1890?"
+"y": "casados en 1891"
 },
 "delfina": {
 "n": "Delfina",
@@ -266,10 +269,10 @@ window.FAMILIA={
 "st": "hip",
 "f": null,
 "m": null,
-"cu": "Pareja casada en Convención hacia 1890 o 1891, según el índice",
-"tx": "Candidata a mamá de Trina solo por los apellidos.",
+"cu": "Se casaron el 16 de febrero de 1891 en Convención, según el árbol de otra familia. El índice del libro coincide.",
+"tx": "Candidata a mamá de Trina por los apellidos. En 1920 una Trinidad Rincón fue madrina de uno de sus nietos.",
 "h": "",
-"y": "¿1890?"
+"y": "casados en 1891"
 },
 "pio": {
 "n": "Pío",
@@ -311,31 +314,33 @@ window.FAMILIA={
 "n": "José",
 "s": "Guevara",
 "st": "prob",
-"f": null,
-"m": null,
+"f": "evaristo",
+"m": "encarna",
 "cu": "",
-"tx": "Compadre de Pío y Ana Dolores: las dos parejas se bautizaban los hijos. Era solo una pista, hasta que Hernán reconoció que Lucía se apellidaba Guevara Julio.",
+"tx": "Compadre de Pío y Ana Dolores: las dos parejas se bautizaban los hijos. Era solo una pista, hasta que Hernán reconoció que Lucía se apellidaba Guevara Julio. En algunas partidas aparece como José E. Otra familia lo tiene en su árbol como José Encarnación, nacido en El Carmen el 24 de marzo de 1873 y casado con Dolores el 21 de noviembre de 1895.",
 "h": "",
-"y": "1905–1911",
+"y": "¿1873?–1916",
 "docs": [
-"miguel"
+"miguel",
+"maximiliano"
 ],
-"falta": "El bautizo de Lucía o su matrimonio con Trino, que nombrarían a sus papás."
+"falta": "Leer su matrimonio de 1895 en El Carmen y encontrar el bautizo de Lucía."
 },
 "dolores": {
 "n": "Dolores",
 "s": "Julio",
 "st": "prob",
-"f": null,
-"m": null,
+"f": "josecruz",
+"m": "francisd",
 "cu": "",
 "tx": "Esposa de José Guevara. Su apellido, Julio, es el que Hernán reconoció como el segundo de Lucía.",
 "h": "",
-"y": "1905–1911",
+"y": "¿1875?–1916",
 "docs": [
-"miguel"
+"miguel",
+"maximiliano"
 ],
-"falta": "El bautizo de Lucía o su matrimonio con Trino."
+"falta": "Leer su matrimonio de 1895 en El Carmen y encontrar el bautizo de Lucía."
 },
 "pedroa": {
 "n": "Pedro Alcántara",
@@ -510,6 +515,162 @@ window.FAMILIA={
 ]
 ]
 ]
+},
+"evaristo": {
+"n": "Evaristo",
+"s": "Guevara",
+"st": "prob",
+"f": "esteban",
+"m": "josefar",
+"cu": "",
+"tx": "Papá de José Guevara. En los bautizos de Convención de 1916 a 1921 aparece como abuelo de varios niños. Según el árbol de otra familia en FamilySearch, nació en El Carmen el 26 de octubre de 1848 y se casó allí con Encarnación el 16 de noviembre de 1870.",
+"h": "",
+"y": "¿1848?",
+"docs": [
+"maximiliano"
+],
+"falta": "Leer su matrimonio de 1870 en El Carmen."
+},
+"encarna": {
+"n": "Encarnación",
+"s": "Picón",
+"st": "prob",
+"f": "josecarm",
+"m": "casimira",
+"cu": "",
+"tx": "Mamá de José Guevara y esposa de Evaristo. Según el árbol de otra familia en FamilySearch, se casó en El Carmen el 16 de noviembre de 1870.",
+"h": "",
+"y": "¿1850?",
+"docs": [
+"maximiliano"
+],
+"falta": "Leer su matrimonio de 1870 en El Carmen."
+},
+"josecruz": {
+"n": "José de la Cruz",
+"s": "Julio",
+"st": "prob",
+"f": "trinidadj",
+"m": "justa",
+"cu": "",
+"tx": "Papá de Dolores Julio. De él viene el apellido que Hernán reconoció. Según el árbol de otra familia en FamilySearch, nació hacia 1845.",
+"h": "",
+"y": "¿1845?",
+"docs": [
+"maximiliano"
+],
+"falta": "Su matrimonio con Francisca Pérez."
+},
+"francisd": {
+"n": "Francisca D.",
+"s": "Pérez",
+"st": "prob",
+"f": "santiagop",
+"m": "carmenv",
+"cu": "",
+"tx": "Mamá de Dolores Julio. El cura solo dejó la inicial de su segundo nombre. El árbol de otra familia en FamilySearch la llama Francisca de los Dolores, y la inicial coincide.",
+"h": "",
+"y": "¿1848?",
+"docs": [
+"maximiliano"
+],
+"falta": "Leer su bautizo en El Carmen."
+},
+"esteban": {
+"n": "Juan Esteban",
+"s": "Guevara",
+"st": "hip",
+"f": null,
+"m": null,
+"cu": "Se habría casado con Josefa el 9 de noviembre de 1824 en El Carmen",
+"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"h": "",
+"y": "¿1803?",
+"falta": "Leer la partida original en el libro de El Carmen."
+},
+"josefar": {
+"n": "Josefa Braulia",
+"s": "Rincón Picón",
+"st": "hip",
+"f": null,
+"m": null,
+"cu": "Se habría casado con Juan Esteban el 9 de noviembre de 1824 en El Carmen",
+"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original. Un segundo árbol la llama Josefa Ballesteros, así que hay que comprobar el apellido.",
+"h": "",
+"y": "¿1806?",
+"falta": "Leer la partida original en el libro de El Carmen."
+},
+"josecarm": {
+"n": "José del Carmen",
+"s": "Picón González",
+"st": "hip",
+"f": null,
+"m": null,
+"cu": "Se habría casado con Casimira el 24 de septiembre de 1846 en El Carmen",
+"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"h": "",
+"y": "¿1826?",
+"falta": "Leer la partida original en el libro de El Carmen."
+},
+"casimira": {
+"n": "Casimira",
+"s": "Ballesteros García",
+"st": "hip",
+"f": null,
+"m": null,
+"cu": "Se habría casado con José del Carmen el 24 de septiembre de 1846 en El Carmen",
+"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"h": "",
+"y": "¿1823?",
+"falta": "Leer la partida original en el libro de El Carmen."
+},
+"trinidadj": {
+"n": "José de la Trinidad",
+"s": "Julio Santiago",
+"st": "hip",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"h": "",
+"y": "¿1823?",
+"falta": "Leer la partida original en el libro de El Carmen."
+},
+"justa": {
+"n": "María Justa",
+"s": "Bustos",
+"st": "hip",
+"f": null,
+"m": null,
+"cu": "",
+"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"h": "",
+"y": "¿1820?",
+"falta": "Leer la partida original en el libro de El Carmen."
+},
+"santiagop": {
+"n": "Santiago",
+"s": "Pérez",
+"st": "hip",
+"f": null,
+"m": null,
+"cu": "Se habría casado con María del Carmen el 22 de octubre de 1844 en El Carmen",
+"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"h": "",
+"y": "casado ¿1844?",
+"falta": "Leer la partida original en el libro de El Carmen."
+},
+"carmenv": {
+"n": "María del Carmen",
+"s": "Villarreal Jaime",
+"st": "hip",
+"f": null,
+"m": null,
+"cu": "Se habría casado con Santiago el 22 de octubre de 1844 en El Carmen",
+"tx": "Aparece en el árbol de otra familia en FamilySearch, con partidas de El Carmen citadas. Todavía no hemos leído la original.",
+"h": "",
+"y": "¿1829?",
+"falta": "Leer la partida original en el libro de El Carmen."
 }
 },
 "papeles": {
@@ -750,7 +911,7 @@ window.FAMILIA={
 "La pista hacia Lucía Guevara"
 ]
 ],
-"res": "Los padrinos, José Guevara y Dolores Julio, eran muy probablemente los papás de Lucía, la esposa de Trino. Hernán reconoció después que ella se apellidaba Guevara Julio."
+"res": "Los padrinos, José Guevara y Dolores Julio, eran muy probablemente los papás de Lucía, la esposa de Trino. Hernán reconoció después que ella se apellidaba Guevara Julio. Las dos parejas eran compadres: en 1911 Pío y Ana Dolores fueron los padrinos de Carmelo Enrique Guevara Julio."
 },
 "melquiades": {
 "a": 1914,
@@ -787,6 +948,41 @@ window.FAMILIA={
 ]
 ],
 "res": "El margen de esta partida cuenta otra historia: en 1938 otro cura volvió a la misma página para anotar con quién se casó."
+},
+"maximiliano": {
+"a": 1916,
+"t": "Los cuatro abuelos",
+"tipo": "Bautizo · 5 de noviembre de 1916",
+"lugar": "Capilla de San Miguel, Convención",
+"gente": [
+"joseg",
+"dolores",
+"evaristo",
+"encarna",
+"josecruz",
+"francisd",
+"lucia"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QSQ-G9ZR-HB8Y?view=fullText&lang=en",
+"pie": "San José de Convención, libro 1915–1918, imagen 78",
+"margen": "Maximiliano Guevara",
+"txt": "En la capilla de S. Miguel, a cinco de Noviembre de mil novecientos diez y seis, yo el cura bauticé a un niño que nació el doce de Octubre último, a quien nombré [[a|Maximiliano, hijo legítimo de José Guevara y Dolores Julio]]. [[b|Abuelos paternos Evaristo Guevara y Encarnación Picón]]; [[c|maternos José de la C. Julio y Francisca D. Pérez]]…",
+"firma": "Benito Ovalle A.",
+"n": [
+[
+"a",
+"Muy probablemente, un hermano de Lucía"
+],
+[
+"b",
+"Los papás de José Guevara"
+],
+[
+"c",
+"Los papás de Dolores Julio"
+]
+],
+"res": "Por estos años el cura de Convención empezó a anotar a los abuelos. Gracias a eso, el bautizo de un hermano menor nos da cuatro nombres que no aparecían en ningún otro papel de la familia. La partida de Lucía todavía falta, así que los damos por muy probables."
 },
 "cedulas": {
 "a": 1961,
@@ -850,8 +1046,11 @@ window.FAMILIA={
 "Faltaba saber si ese Trinidad era nuestro Trino. Le preguntamos a Hernán cómo se llamaba el papá y si había un hermano Ángel María. Contestó que sí, que un hermano se llamaba Ángel María, y que el papá era Pío Quintero. El libro dice lo mismo.",
 "Quedaba Lucía, su esposa. Los padrinos de un hermano de Trino eran José Guevara y Dolores Julio. Cuando Hernán los vio en el árbol, se acordó: el segundo apellido de Lucía era Julio."
 ],
-"",
-[]
+"maximiliano",
+[
+"Ese segundo apellido abrió otra puerta. En 1916 José y Dolores bautizaron a Maximiliano, y el cura anotó a los cuatro abuelos: Evaristo Guevara, Encarnación Picón, José de la Cruz Julio y Francisca Pérez.",
+"Con esos nombres apareció otra familia que ya los tenía en su árbol. Dice que los Guevara y los Julio venían de El Carmen, y nombra a los papás de cada uno, nacidos entre 1800 y 1830, más o menos. Falta leer esas partidas para darlo por seguro."
+]
 ],
 [
 "Sanguino y Lobo · 1907–1914",
@@ -883,10 +1082,11 @@ window.FAMILIA={
 ],
 "preguntas": [
 "¿Ana Dolores, la mamá de Trino, era Santiago Angarita?",
+"¿Lucía contaba que su familia venía de El Carmen?",
 "¿Cuál era el segundo apellido de Pío Quintero?",
 "¿Quién más se acuerda de Llano Grande y de Ramona Rojas?",
 "¿En qué año se casaron Trino y Lucía?",
-"¿Los papás de Trina eran Carlos Rincón y Delfina Reyes?",
+"¿Trina se llamaba Trinidad? ¿Tenía un hermano Casimiro?",
 "¿Alguien tiene fotos de los abuelos?"
 ],
 "lugares": [
