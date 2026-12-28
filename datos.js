@@ -116,7 +116,7 @@ window.FAMILIA={
 "m": "eusebia",
 "cu": "Nació el 12 de mayo de 1896; bautizado el 22 de julio de 1896 en Convención",
 "tx": "Lo bautizaron a los dos meses, en julio de 1896. Sesenta y cinco años después sacó la cédula en Tibú, el mismo día que Trina, y la firmó de su puño.",
-"h": "Rita (1899), Clemente (1910) y Otoniel (1911)",
+"h": "Filiberto (1893), Rita (1899), Clemente (1910) y Otoniel (1911)",
 "y": "1896",
 "foto": "aquileo.jpg",
 "docs": [
@@ -229,15 +229,16 @@ window.FAMILIA={
 "st": "doc",
 "f": null,
 "m": "gregoria",
-"cu": "",
+"cu": "En 1887 y en 1893 estaba en Teorama con Eusebia",
 "tx": "Papá de Aquileo. Hernán recordaba su nombre, y el nombre siguió vivo en la familia. Hay un Clemente Urón bautizado en Convención en 1864 que podría ser él.",
 "h": "",
 "y": "¿1864?",
 "docs": [
+"filiberto93",
 "aquileo",
 "clemente"
 ],
-"falta": "Saber si es el mismo Clemente bautizado en 1864, hijo de Gregoria."
+"falta": "Su matrimonio con Eusebia, quizás en Teorama antes de 1893. Diría si es el hijo de Gregoria."
 },
 "eusebia": {
 "n": "Eusebia",
@@ -246,9 +247,10 @@ window.FAMILIA={
 "f": null,
 "m": null,
 "cu": "",
-"tx": "Mamá de Aquileo. Su nombre volvió a aparecer en la familia dos generaciones después.",
+"tx": "Mamá de Aquileo. Los curas la escribieron Ovalle, Ovallos y Oballos. Su nombre volvió a aparecer en la familia dos generaciones después.",
 "h": "",
 "docs": [
+"filiberto93",
 "aquileo"
 ]
 },
@@ -401,13 +403,16 @@ window.FAMILIA={
 "st": "hip",
 "f": "pedrou",
 "m": "francisca",
-"cu": "La confirmaron en Convención en 1837",
-"tx": "Mamá del Clemente bautizado en 1864, que podría ser o no el nuestro.",
+"cu": "La confirmaron en Convención en 1837. En 1871 seguía soltera y vendió en Ocaña la casa de su papá",
+"tx": "Mamá de María Mercedes (1860) y de Clemente (1864). Los dos llevaron su apellido. Si este Clemente es el nuestro, el Urón nos llega por ella.",
 "h": "María Ana (1829)",
 "y": "1837",
 "docs": [
 "confirma37",
-"clemente"
+"mercedes60",
+"clemente",
+"poder71",
+"venta71"
 ]
 },
 "pedrou": {
@@ -416,16 +421,19 @@ window.FAMILIA={
 "st": "hip",
 "f": null,
 "m": null,
-"cu": "En 1829 bautizó a su hija María Ana en Ocaña. En 1837 ya estaba en Convención, donde confirmaron a Gregoria",
+"cu": "En 1829 bautizó a su hija María Ana en Ocaña. En 1837 ya estaba en Convención. En 1871 era viudo y vendió la casa que había construido en Ocaña",
 "tx": "El Urón más antiguo de esta línea. Llegó a Convención desde Ocaña. Es antepasado nuestro solo si el Clemente de 1864 es el nuestro.",
 "h": "",
 "y": "1829",
 "docs": [
 "ocana29",
 "confirma37",
-"clemente"
+"mercedes60",
+"clemente",
+"poder71",
+"venta71"
 ],
-"falta": "Su bautizo o su matrimonio en Ocaña, para saber quiénes eran sus papás."
+"falta": "El nombre de su papá, que le dejó el lote en Ocaña."
 },
 "francisca": {
 "n": "Francisca",
@@ -433,13 +441,14 @@ window.FAMILIA={
 "st": "hip",
 "f": null,
 "m": null,
-"cu": "",
+"cu": "En julio de 1871 Pedro ya era viudo",
 "tx": "Esposa de Pedro. Es la abuela materna del Clemente bautizado en 1864.",
 "h": "",
 "y": "1829",
 "docs": [
 "ocana29",
 "confirma37",
+"mercedes60",
 "clemente"
 ]
 },
@@ -1551,6 +1560,127 @@ window.FAMILIA={
 ]
 ],
 "res": "Son pocos nombres en una lista, pero dicen dos cosas: Gregoria era hija de Pedro y Francisca, y en 1837 la familia ya estaba en Convención."
+},
+"mercedes60": {
+"a": 1860,
+"t": "María Mercedes",
+"tipo": "Bautizo · 4 de noviembre de 1860",
+"lugar": "Convención",
+"gente": [
+"gregoria",
+"pedrou",
+"francisca"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-99ZR-H5MS?view=fullText&lang=en",
+"pie": "San José de Convención, libro 1845–1870, página 256",
+"margen": "María M. Urón",
+"txt": "En esta Santa Iglesia parroquial del Señor San José de la Convención, a los cuatro días del mes de Noviembre, mil ochocientos sesenta, yo el Presbítero José Julián Morineli, cura propio de dicha parroquia, certifico que bauticé solemnemente i puse los santos óleos i crisma a una niña a quien le puse por nombre [[a|María Mercedes, hija natural de Gregoria Urón]]. Sus abuelos [[b|paternos no conocidos]], i maternos [[c|Pedro Urón i Francisca Sánchez]]. Nació el veinte i cuatro de Septiembre, i fue madrina Rita Carrascal, a quien le advertí el parentesco i obligaciones, de que doy fe.",
+"firma": "José Julián Morineli",
+"n": [
+[
+"a",
+"La hija de Gregoria, cuatro años antes que Clemente"
+],
+[
+"b",
+"Otra vez, del papá no se sabe nada"
+],
+[
+"c",
+"Los mismos abuelos que en 1864"
+]
+],
+"res": "Gregoria tuvo por lo menos dos hijos sin casarse, María Mercedes y Clemente. Los dos llevaron el apellido de ella."
+},
+"poder71": {
+"a": 1871,
+"t": "A su hija, la señora Gregoria",
+"tipo": "Poder ante notario · 15 de julio de 1871",
+"lugar": "Convención",
+"gente": [
+"pedrou",
+"gregoria"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-372Y-79ZQ-5?view=fullText&lang=en",
+"pie": "Notaría de Ocaña, 1871, página 942",
+"margen": "",
+"txt": "Compareció el Señor [[a|Pedro Urón, vecino de este distrito, de estado viudo]]… confiere poder amplio a [[b|su hija la Señora Gregoria Urón]], vecina de este mismo distrito, [[c|mayor de edad i de estado célibe]]…",
+"firma": "",
+"n": [
+[
+"a",
+"Ya no estaba su esposa"
+],
+[
+"b",
+"Un segundo papel que los une como papá e hija"
+],
+[
+"c",
+"Gregoria seguía soltera"
+]
+],
+"res": "Pedro quería vender su casa de Ocaña y mandó a Gregoria a hacerlo. Él no firmó: otro firmó a ruego suyo. Este papel demuestra que el Pedro de Convención es el mismo que venía de Ocaña."
+},
+"venta71": {
+"a": 1871,
+"t": "La casa de Ocaña",
+"tipo": "Venta de una casa · 1871",
+"lugar": "Ocaña",
+"gente": [
+"pedrou",
+"gregoria"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QHK-W72Y-H39H?view=fullText&lang=en",
+"pie": "Notaría de Ocaña, 1871, páginas 944 a 946",
+"margen": "",
+"txt": "…una casa [[a|de bahareque i teja con su cocina]]… [[b|el plano por herencia paterna]], i [[c|el edificio construido a su costa]]…",
+"firma": "",
+"n": [
+[
+"a",
+"Así era la casa"
+],
+[
+"b",
+"El lote lo heredó Pedro de su papá"
+],
+[
+"c",
+"La casa la levantó él"
+]
+],
+"res": "Gregoria la vendió en nombre de su papá por 200 pesos, a José Trinidad López. La escritura dice que el lote venía del papá de Pedro, pero no dice cómo se llamaba. Es la señal más antigua que tenemos de esta familia en Ocaña."
+},
+"filiberto93": {
+"a": 1893,
+"t": "Un hermano en Teorama",
+"tipo": "Bautizo · 25 de agosto de 1893",
+"lugar": "Teorama",
+"gente": [
+"clemente",
+"eusebia"
+],
+"url": "https://www.familysearch.org/ark:/61903/3:1:3QS7-L9ZR-4KJP?view=fullText&lang=en",
+"pie": "San Isidro Labrador de Teorama, libro 1892–1897, página 48",
+"margen": "Filverto Urón",
+"txt": "En Teorama, veinticinco de Agosto de mil ochocientos noventa y tres, bauticé solemnemente a un niño que [[a|nació el siete de Abril]] y lo llamé [[b|Filverto]], hijo legítimo de [[c|Clemente Urón y Eusebia Oballos]]. Padrinos Ramón Martínez y Vitorina Ovallos. Doy fe.",
+"firma": "",
+"n": [
+[
+"a",
+"Tres años antes que Aquileo"
+],
+[
+"b",
+"Filiberto, como lo escribió el cura"
+],
+[
+"c",
+"Los papás de Aquileo. Aquí el apellido de ella es Ovallos"
+]
+],
+"res": "Antes de bautizar a Aquileo en Convención, Clemente y Eusebia estaban en Teorama. En 1887 ya eran allí padrinos de un hijo de Nicolás Ovallos y Ramona Rincón, los mismos que en 1896 fueron padrinos de Aquileo."
 }
 },
 "relato": [
@@ -1559,7 +1689,8 @@ window.FAMILIA={
 "Un apellido escaso",
 [
 "El primer papel de esta línea está en Ocaña. El 22 de febrero de 1829, Pedro María Urón y Francisca Sánchez bautizaron allí a una niña, María Ana. En 1837 la familia ya estaba en Convención, donde confirmaron a otra hija, María Gregoria.",
-"En 1864 bautizan en Convención a un Clemente Urón, hijo de Gregoria y nieto de Pedro y Francisca. No sabemos si es el nuestro. Sí sabemos que un Clemente Urón y Eusebia Ovalle llevaron a bautizar a Aquileo el 22 de julio de 1896."
+"Gregoria tuvo a María Mercedes en 1860 y a Clemente en 1864, sin casarse, y en los dos bautizos el cura escribió que los abuelos paternos no eran conocidos. Los niños llevaron el apellido de ella. En 1871 su papá, viudo, la mandó a vender la casa que él había levantado en Ocaña, en un lote heredado de su propio papá.",
+"No sabemos si ese Clemente es el nuestro. Sí sabemos que un Clemente Urón y Eusebia Ovalle estaban en Teorama en 1893, y que llevaron a bautizar a Aquileo en Convención el 22 de julio de 1896."
 ],
 "aquileo",
 [
@@ -1654,7 +1785,9 @@ window.FAMILIA={
 "tx": "El centro de casi todo. En la parroquia de San José están los bautizos de Aquileo, Trino y Melquiades.",
 "docs": [
 "confirma37",
+"mercedes60",
 "clemente",
+"poder71",
 "aquileo",
 "mellizos",
 "trinidad",
@@ -1712,9 +1845,23 @@ window.FAMILIA={
 8.237
 ],
 "d": "Norte de Santander",
-"tx": "De aquí es Camilo. Y aquí estaban Pedro Urón y Francisca Sánchez en 1829, antes de irse a Convención.",
+"tx": "De aquí es Camilo. Y aquí estaban Pedro Urón y Francisca Sánchez en 1829, antes de irse a Convención. Pedro conservó su casa hasta 1871.",
 "docs": [
-"ocana29"
+"ocana29",
+"venta71"
+]
+},
+{
+"id": "teorama",
+"n": "Teorama",
+"c": [
+-73.287,
+8.437
+],
+"d": "Norte de Santander",
+"tx": "Aquí vivían Clemente y Eusebia antes de que naciera Aquileo.",
+"docs": [
+"filiberto93"
 ]
 },
 {
