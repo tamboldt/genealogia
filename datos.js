@@ -238,7 +238,7 @@ window.FAMILIA={
 "aquileo",
 "clemente"
 ],
-"falta": "Su matrimonio con Eusebia, que diría si es el hijo de Gregoria. No está en los libros de Teorama de 1882 a 1893; falta mirar en Convención."
+"falta": "Su matrimonio con Eusebia, que diría si es el hijo de Gregoria. No está en los libros de Teorama de 1882 a 1893 ni en el índice de Convención de 1873 a 1895, que casi no trae nada entre 1881 y 1884."
 },
 "eusebia": {
 "n": "Eusebia",
